@@ -4,3 +4,4 @@
 * * [API Information](https://github.com/DanHutsul/Data-Analysis-Final/wiki)
 * Documentation:
 * * [Answers](https://github.com/DanHutsul/Data-Analysis-Final/wiki/Answers)
+* * [Data Analysis](https://github.com/DanHutsul/Data-Analysis-Final/wiki/Data-Analysis)
